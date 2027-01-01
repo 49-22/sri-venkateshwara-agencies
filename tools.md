@@ -1,0 +1,1 @@
+<!-- To be updated by agent whenever it takes a decision regrding a technology usage or tool usage or anything as such which is worth noting -->
